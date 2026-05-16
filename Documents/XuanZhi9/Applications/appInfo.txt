@@ -1,0 +1,1 @@
+[{"appName":"Anime Witcher","appPackage":"com.anime.witcher","appVersion":"1.2.6"}]
